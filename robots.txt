@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codewithhamza119.github.io/ai-tools-bot-seo/sitemap.xml
